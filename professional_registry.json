@@ -1,0 +1,36 @@
+{
+    "schema_version": 1,
+    "admin": {
+        "admin_id": "ADMIN001",
+        "credentials": {
+            "algorithm": "pbkdf2_sha256",
+            "iterations": 250000,
+            "salt": "iqliOEVViI9N5Ofds45nag==",
+            "hash": "cI+3gVPevoGx03dXGiAum59lGKciDkbSeQqlaBSFw9M="
+        }
+    },
+    "professionals": {
+        "caa07161-634a-4fac-af11-b34ba064edf8": {
+            "full_name": "Alex Morgan",
+            "sector": "medical",
+            "country": "Italy",
+            "jurisdiction": "Italy",
+            "professional_body": "TEST Medical Registry",
+            "registration_number": "TEST-MED-0001",
+            "specialization": "Endocrinology",
+            "verification_status": "PENDING",
+            "verification_source": "",
+            "verification_reference": "",
+            "verified_at": null,
+            "expires_at": null,
+            "credentials": {
+                "algorithm": "pbkdf2_sha256",
+                "iterations": 250000,
+                "salt": "rv1b+l5pRK8c/2lHf4DOGg==",
+                "hash": "vaeuw5nqzcKfvTJdl3xg0s1/08C6VLHWXj+ya/tZduo="
+            },
+            "admin_registration_confirmed": true,
+            "admin_confirmed_at": "2026-12-28T12:45:21.957255+00:00"
+        }
+    }
+}
