@@ -19,10 +19,10 @@ The project **does not diagnose, provide licensed advice, independently verify p
 
 | Earlier project | Contribution to Project 7 | Current implementation |
 |---|---|---|
-| Project 1, Data Analysis | Data preparation and quality checks | `DataQualityAgent` filters incomplete/duplicate evidence and retains provenance. |
-| Project 2, Machine Learning | Evaluation methodology and error analysis | Labeled sector tests, accuracy checks, regression testing, and failure analysis. No prior Random Forest model is deployed here. |
-| Project 5, Generative AI | Structured prompting and grounded drafting | LLM-based `ClassifierAgent` and `SpecializedAgent`. |
-| Project 6, Agentic AI | Agent decomposition, tool use, and orchestration | `SourceRoutingAgent`, `EvidenceRetrievalAgent`, and `Orchestrator`, with human-review gating. |
+| Project I, Data Analysis | Data preparation and quality checks | `DataQualityAgent` filters incomplete/duplicate evidence and retains provenance. |
+| Project II, Machine Learning | Evaluation methodology and error analysis | Labeled sector tests, accuracy checks, regression testing, and failure analysis. No prior Random Forest model is deployed here. |
+| Project V, Generative AI | Structured prompting and grounded drafting | LLM-based `ClassifierAgent` and `SpecializedAgent`. |
+| Project VI, Agentic AI | Agent decomposition, tool use, and orchestration | `SourceRoutingAgent`, `EvidenceRetrievalAgent`, and `Orchestrator`, with human-review gating. |
 
 These are **methodological integrations** where indicated, not a claim that the original models or datasets were copied into this notebook. The integrated workflow and professional-review prototype are new Project 7 work.
 
