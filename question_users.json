@@ -1,0 +1,12 @@
+{
+  "users": {
+    "e8a40d83-258b-4889-af20-18d82a60e599": {
+      "name": "Marco Dallas",
+      "credentials": {
+        "salt": "a/iuuiXRH+bwzF4zczmijw==",
+        "hash": "Je+L4VZ9VsadykKKamfz0vY8O0grv4alV0FCE6eOdSY=",
+        "iterations": 250000
+      }
+    }
+  }
+}

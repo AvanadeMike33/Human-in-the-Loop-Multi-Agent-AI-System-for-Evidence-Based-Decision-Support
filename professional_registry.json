@@ -1,36 +1,73 @@
 {
-    "schema_version": 1,
-    "admin": {
-        "admin_id": "ADMIN001",
-        "credentials": {
-            "algorithm": "pbkdf2_sha256",
-            "iterations": 250000,
-            "salt": "iqliOEVViI9N5Ofds45nag==",
-            "hash": "cI+3gVPevoGx03dXGiAum59lGKciDkbSeQqlaBSFw9M="
-        }
-    },
-    "professionals": {
-        "caa07161-634a-4fac-af11-b34ba064edf8": {
-            "full_name": "Alex Morgan",
-            "sector": "medical",
-            "country": "Italy",
-            "jurisdiction": "Italy",
-            "professional_body": "TEST Medical Registry",
-            "registration_number": "TEST-MED-0001",
-            "specialization": "Endocrinology",
-            "verification_status": "PENDING",
-            "verification_source": "",
-            "verification_reference": "",
-            "verified_at": null,
-            "expires_at": null,
-            "credentials": {
-                "algorithm": "pbkdf2_sha256",
-                "iterations": 250000,
-                "salt": "rv1b+l5pRK8c/2lHf4DOGg==",
-                "hash": "vaeuw5nqzcKfvTJdl3xg0s1/08C6VLHWXj+ya/tZduo="
-            },
-            "admin_registration_confirmed": true,
-            "admin_confirmed_at": "2026-12-28T12:45:21.957255+00:00"
-        }
+  "schema_version": 1,
+  "admin": {
+    "admin_id": "ADMIN001",
+    "credentials": {
+      "algorithm": "pbkdf2_sha256",
+      "iterations": 250000,
+      "salt": "iqliOEVViI9N5Ofds45nag==",
+      "hash": "cI+3gVPevoGx03dXGiAum59lGKciDkbSeQqlaBSFw9M="
     }
+  },
+  "professionals": {
+    "caa07161-634a-4fac-af11-b34ba064edf8": {
+      "full_name": "Alex Morgan",
+      "sector": "medical",
+      "country": "Italy",
+      "jurisdiction": "Italy",
+      "professional_body": "TEST Medical Registry",
+      "registration_number": "TEST-MED-0001",
+      "specialization": "Endocrinology",
+      "verification_status": "PENDING",
+      "verification_source": "",
+      "verification_reference": "",
+      "verified_at": null,
+      "expires_at": null,
+      "credentials": {
+        "algorithm": "pbkdf2_sha256",
+        "iterations": 250000,
+        "salt": "rv1b+l5pRK8c/2lHf4DOGg==",
+        "hash": "vaeuw5nqzcKfvTJdl3xg0s1/08C6VLHWXj+ya/tZduo="
+      },
+      "admin_registration_confirmed": true,
+      "admin_confirmed_at": "2026-12-28T12:45:21.957255+00:00",
+      "registration_confirmed": true
+    },
+    "66b6392c-97fc-4d5f-946f-7f58a45b7e04": {
+      "full_name": "Michele Doc",
+      "sector": "medical",
+      "country": "Italy",
+      "jurisdiction": "Italy",
+      "professional_body": "TEST Medical Registry",
+      "registration_number": "TEST-MED-0001",
+      "specialization": "Endocrinology",
+      "credentials": {
+        "salt": "6RwHrXCa/WpSsrrBXChCcw==",
+        "hash": "qRNvW5TlW0u5CpiYtLUy4QurvXyGVRXLblkAbIxavtc=",
+        "iterations": 250000
+      },
+      "verification_status": "VERIFIED",
+      "verified_at": "2026-12-28T13:05:10.532843+00:00",
+      "expires_at": "2027-12-28T13:05:10.532863+00:00",
+      "verification_source": "doc.com",
+      "verification_reference": "Book"
+    }
+  },
+  "admin_audit": [
+    {
+      "professional_id": "caa07161-634a-4fac-af11-b34ba064edf8",
+      "action": "1",
+      "at": "2026-12-28T13:04:15.933484+00:00"
+    },
+    {
+      "professional_id": "66b6392c-97fc-4d5f-946f-7f58a45b7e04",
+      "action": "2",
+      "at": "2026-12-28T13:05:10.532883+00:00"
+    },
+    {
+      "professional_id": "caa07161-634a-4fac-af11-b34ba064edf8",
+      "action": "1",
+      "at": "2026-12-28T13:05:58.989699+00:00"
+    }
+  ]
 }

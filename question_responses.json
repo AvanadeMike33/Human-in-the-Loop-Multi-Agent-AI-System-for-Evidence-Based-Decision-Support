@@ -1,0 +1,72 @@
+{
+  "requests": {
+    "05cfce76-04ec-4c68-b67e-d6f0366919e5": {
+      "request_id": "05cfce76-04ec-4c68-b67e-d6f0366919e5",
+      "user_id": "e8a40d83-258b-4889-af20-18d82a60e599",
+      "question": "What are the main causes of Type 2 diabetes?",
+      "sector": "medical",
+      "status": "REQUEST_CHANGES",
+      "created_at": "2026-12-28T13:01:31.213552+00:00",
+      "draft": "The provided sources do not contain specific information regarding the main causes of Type 2 diabetes. They primarily consist of bibliographic metadata and do not assess clinical conclusions or provide detailed insights into the etiology of the disease.",
+      "approved_answer": null,
+      "review": {
+        "reviewer_id": "66b6392c-97fc-4d5f-946f-7f58a45b7e04",
+        "decision": "REQUEST_CHANGES",
+        "comments": "The retrieved evidence is insufficient to answer the user's question accurately. The AI should retrieve more relevant scientific sources focusing on the causes, risk factors, and pathophysiology of Type 2 diabetes. The response must distinguish established risk factors from underlying biological mechanisms and avoid unsupported medical claims.",
+        "at": "2026-12-28T13:08:34.436980+00:00"
+      },
+      "evidence": [
+        {
+          "title": "[Analysis of the association between diabetic nephropathy and the risk of liver fibrosis in patients with type 2 diabetes mellitus].",
+          "source": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43244255/"
+        },
+        {
+          "title": "Mitochondrial Diabetes Mellitus: Causes of Misdiagnosis and Strategies for Early Recognition.",
+          "source": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43230748/"
+        },
+        {
+          "title": "Interpretable machine learning identifies baseline predictors of incident metabolic syndrome in population-based cohorts.",
+          "source": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43229191/"
+        },
+        {
+          "title": "Magnitude of multimorbidity and its determinants among patients with type 2 diabetes mellitus, Northwest Ethiopia: a multicentre cross-sectional study.",
+          "source": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43228437/"
+        },
+        {
+          "title": "[The economic burden of type 2 diabetes mellitus in the Russian Federation: the contribution of complications and the role of medical rehabilitation (analytical review)].",
+          "source": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43217652/"
+        },
+        {
+          "title": "The MAP-CHD Registry",
+          "source": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/study/NCT07004452"
+        },
+        {
+          "title": "Exercise Following Bariatric Surgery for Severe/Morbid Obesity (EFIBAR)",
+          "source": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/study/NCT03497546"
+        },
+        {
+          "title": "Changes in Body Composition Including Muscle With Anti-Obesity Medications, Both With and Without Exercise",
+          "source": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/study/NCT07698145"
+        },
+        {
+          "title": "Multi-morbidity Screening in People With Type 2 Diabetes and Pre Diabetes",
+          "source": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/study/NCT06053177"
+        },
+        {
+          "title": "A Study to Learn How Well a Monitoring System Called Continuous Glucose Monitoring (CGM) Which Measures Glucose on an Ongoing Basis Works and How Safe it is in Chinese Patients in Usual Practice",
+          "source": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/study/NCT05038761"
+        }
+      ]
+    }
+  }
+}
