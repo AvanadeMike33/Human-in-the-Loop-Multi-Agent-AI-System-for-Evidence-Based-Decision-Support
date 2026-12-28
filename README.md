@@ -122,17 +122,6 @@ Retrieved document counts are not relevance scores. Human citation-relevance and
 - The notebook and local JSON storage are **not suitable for real patient/client data**.
 - A production version would need an identity provider, verified administrator roles, independent professional credential checks, database transactions, encryption, consent, retention/deletion policies, and incident response.
 
-## Project 7 submission checklist
-
-- [ ] Include the final executable notebook and any required supporting files.
-- [ ] Include an architecture diagram or structured system description.
-- [ ] Explain integration of at least three Projects 1-6 with evidence from the original work.
-- [ ] Document executed tests, strengths, tradeoffs, failure cases, and ethical limitations.
-- [ ] Submit **`module_summary.pdf`**, **1,500-2,000 words**, with all seven required sections, at least three credible APA 7 references, and at least one scholarly reference.
-- [ ] Generate **`requirements.txt`** with `pip freeze > requirements.txt` in the execution environment.
-- [ ] Remove secrets and sanitize JSON/output files before sharing.
-
-**Project 8:** The 15-minute mentor presentation and defense happen in Project 8, not Project 7. The architecture, evaluation, safeguards, limitations, and professional relevance here are intended to support that later defense.
 
 ## Selected references
 
