@@ -1,0 +1,10 @@
+{
+    "sector": "finance",
+    "company": "Microsoft",
+    "cik": "0000789019",
+    "classification_scenarios": 3,
+    "correct_classifications": 3,
+    "classification_accuracy": 1.0,
+    "sec_documents_retrieved": 5,
+    "evaluated_at": "2026-12-28T15:25:56.743613+00:00"
+}

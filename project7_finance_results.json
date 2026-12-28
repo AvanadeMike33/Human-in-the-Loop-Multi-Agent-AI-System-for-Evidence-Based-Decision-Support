@@ -2,7 +2,7 @@
   {
     "expected_sector": "finance",
     "question": "What risks are disclosed in a company annual report?",
-    "tested_at": "2026-12-28T14:40:17.947954+00:00",
+    "tested_at": "2026-12-28T15:13:05.653272+00:00",
     "classification_correct": null,
     "retrieval_count": 0,
     "retrieval_errors": [],
@@ -13,7 +13,7 @@
   {
     "expected_sector": "finance",
     "question": "How has a company revenue changed over recent reporting periods?",
-    "tested_at": "2026-12-28T14:40:17.947965+00:00",
+    "tested_at": "2026-12-28T15:13:05.653279+00:00",
     "classification_correct": null,
     "retrieval_count": 0,
     "retrieval_errors": [],
@@ -24,7 +24,7 @@
   {
     "expected_sector": "finance",
     "question": "What limitations affect financial statement analysis?",
-    "tested_at": "2026-12-28T14:40:17.947967+00:00",
+    "tested_at": "2026-12-28T15:13:05.653280+00:00",
     "classification_correct": null,
     "retrieval_count": 0,
     "retrieval_errors": [],

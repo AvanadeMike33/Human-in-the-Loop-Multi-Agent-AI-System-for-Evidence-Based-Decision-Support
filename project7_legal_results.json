@@ -2,7 +2,7 @@
   {
     "expected_sector": "legal",
     "question": "What does the EU AI Act require for high-risk AI systems?",
-    "tested_at": "2026-12-28T14:36:02.506878+00:00",
+    "tested_at": "2026-12-28T15:12:13.965496+00:00",
     "classification_correct": true,
     "retrieval_count": 0,
     "retrieval_errors": [
@@ -16,7 +16,7 @@
   {
     "expected_sector": "legal",
     "question": "What are the main principles of GDPR data minimization?",
-    "tested_at": "2026-12-28T14:36:19.924273+00:00",
+    "tested_at": "2026-12-28T15:12:31.082901+00:00",
     "classification_correct": true,
     "retrieval_count": 0,
     "retrieval_errors": [
@@ -30,7 +30,7 @@
   {
     "expected_sector": "legal",
     "question": "What transparency obligations apply to AI systems in the EU?",
-    "tested_at": "2026-12-28T14:36:37.224488+00:00",
+    "tested_at": "2026-12-28T15:12:48.332952+00:00",
     "classification_correct": true,
     "retrieval_count": 0,
     "retrieval_errors": [

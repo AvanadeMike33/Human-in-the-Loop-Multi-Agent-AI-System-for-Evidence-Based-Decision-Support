@@ -1,0 +1,116 @@
+[
+  {
+    "expected_sector": "tech",
+    "question": "Why does Python produce a segmentation fault?",
+    "tested_at": "2026-12-28T15:14:56.124912+00:00",
+    "classification_correct": true,
+    "retrieval_count": 10,
+    "retrieval_errors": [],
+    "status": "PENDING_HUMAN_REVIEW",
+    "human_evidence_relevance": null,
+    "human_answer_support": null,
+    "actual_sector": "tech"
+  },
+  {
+    "expected_sector": "tech",
+    "question": "How can I optimize pandas DataFrame operations?",
+    "tested_at": "2026-12-28T15:15:03.752502+00:00",
+    "classification_correct": true,
+    "retrieval_count": 10,
+    "retrieval_errors": [],
+    "status": "PENDING_HUMAN_REVIEW",
+    "human_evidence_relevance": null,
+    "human_answer_support": null,
+    "actual_sector": "tech"
+  },
+  {
+    "expected_sector": "tech",
+    "question": "What causes memory leaks in Python applications?",
+    "tested_at": "2026-12-28T15:15:11.906486+00:00",
+    "classification_correct": true,
+    "retrieval_count": 10,
+    "retrieval_errors": [],
+    "status": "PENDING_HUMAN_REVIEW",
+    "human_evidence_relevance": null,
+    "human_answer_support": null,
+    "actual_sector": "tech"
+  },
+  {
+    "expected_sector": "medical",
+    "question": "What are the main risk factors for Type 2 diabetes?",
+    "tested_at": "2026-12-28T15:15:19.579694+00:00",
+    "classification_correct": true,
+    "retrieval_count": 10,
+    "retrieval_errors": [],
+    "status": "PENDING_HUMAN_REVIEW",
+    "human_evidence_relevance": null,
+    "human_answer_support": null,
+    "actual_sector": "medical"
+  },
+  {
+    "expected_sector": "medical",
+    "question": "What evidence supports exercise in diabetes prevention?",
+    "tested_at": "2026-12-28T15:15:24.500852+00:00",
+    "classification_correct": true,
+    "retrieval_count": 10,
+    "retrieval_errors": [],
+    "status": "PENDING_HUMAN_REVIEW",
+    "human_evidence_relevance": null,
+    "human_answer_support": null,
+    "actual_sector": "medical"
+  },
+  {
+    "expected_sector": "medical",
+    "question": "What are the limitations of continuous glucose monitoring?",
+    "tested_at": "2026-12-28T15:15:30.302469+00:00",
+    "classification_correct": true,
+    "retrieval_count": 10,
+    "retrieval_errors": [],
+    "status": "PENDING_HUMAN_REVIEW",
+    "human_evidence_relevance": null,
+    "human_answer_support": null,
+    "actual_sector": "medical"
+  },
+  {
+    "expected_sector": "legal",
+    "question": "What does the EU AI Act require for high-risk AI systems?",
+    "tested_at": "2026-12-28T15:15:37.306913+00:00",
+    "classification_correct": true,
+    "retrieval_count": 0,
+    "retrieval_errors": [
+      "EUR-Lex: ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=15)"
+    ],
+    "status": "NO_EVIDENCE",
+    "human_evidence_relevance": null,
+    "human_answer_support": null,
+    "actual_sector": "legal"
+  },
+  {
+    "expected_sector": "legal",
+    "question": "What are the main principles of GDPR data minimization?",
+    "tested_at": "2026-12-28T15:15:54.436646+00:00",
+    "classification_correct": true,
+    "retrieval_count": 0,
+    "retrieval_errors": [
+      "EUR-Lex: ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=15)"
+    ],
+    "status": "NO_EVIDENCE",
+    "human_evidence_relevance": null,
+    "human_answer_support": null,
+    "actual_sector": "legal"
+  },
+  {
+    "expected_sector": "legal",
+    "question": "What transparency obligations apply to AI systems in the EU?",
+    "tested_at": "2026-12-28T15:16:11.516589+00:00",
+    "classification_correct": true,
+    "retrieval_count": 0,
+    "retrieval_errors": [
+      "EUR-Lex: ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=15)"
+    ],
+    "status": "NO_EVIDENCE",
+    "human_evidence_relevance": null,
+    "human_answer_support": null,
+    "actual_sector": "legal"
+  }
+]
