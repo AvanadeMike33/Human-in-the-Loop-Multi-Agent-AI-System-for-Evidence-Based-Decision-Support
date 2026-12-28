@@ -51,6 +51,44 @@
       "expires_at": "2027-12-28T13:05:10.532863+00:00",
       "verification_source": "doc.com",
       "verification_reference": "Book"
+    },
+    "162aab53-0788-4732-bfd3-c76885ab51db": {
+      "full_name": "Alex Morgan Rwe",
+      "sector": "medical",
+      "country": "Italy",
+      "jurisdiction": "Italy",
+      "professional_body": "TEST Medical Registry",
+      "registration_number": "TEST-MED-0003",
+      "specialization": "Endocrinology",
+      "credentials": {
+        "salt": "L1gUtinDMPd+vVCFiowXVw==",
+        "hash": "pa8EIYkjLEkTQOEFwZbPJvwflECfxXMy9H2elwi7JiQ=",
+        "iterations": 250000
+      },
+      "verification_status": "VERIFIED",
+      "verified_at": "2026-12-28T13:36:44.701481+00:00",
+      "expires_at": "2027-12-28T13:36:44.701497+00:00",
+      "verification_source": "doc.com",
+      "verification_reference": "343"
+    },
+    "2b2dc64c-7ebe-4f86-8a0d-649f3c7ea9fe": {
+      "full_name": "James Carter",
+      "sector": "tech",
+      "country": "Italy",
+      "jurisdiction": "Italy",
+      "professional_body": "TEST Technology Professionals Registry",
+      "registration_number": "TEST-TECH-0001",
+      "specialization": "Python, AI and Software Engineering",
+      "credentials": {
+        "salt": "21O8zMzJqeUyVESTQLc24w==",
+        "hash": "1puWjo+EqOaE3xTteey06cDFAmMAyYC2LfWL1cH99SI=",
+        "iterations": 250000
+      },
+      "verification_status": "VERIFIED",
+      "verified_at": "2026-12-28T14:20:04.949528+00:00",
+      "expires_at": "2027-12-28T14:20:04.949541+00:00",
+      "verification_source": "tech.com",
+      "verification_reference": "http:github.com/JamesCarter"
     }
   },
   "admin_audit": [
@@ -68,6 +106,16 @@
       "professional_id": "caa07161-634a-4fac-af11-b34ba064edf8",
       "action": "1",
       "at": "2026-12-28T13:05:58.989699+00:00"
+    },
+    {
+      "professional_id": "162aab53-0788-4732-bfd3-c76885ab51db",
+      "action": "2",
+      "at": "2026-12-28T13:36:44.701517+00:00"
+    },
+    {
+      "professional_id": "2b2dc64c-7ebe-4f86-8a0d-649f3c7ea9fe",
+      "action": "2",
+      "at": "2026-12-28T14:20:04.949554+00:00"
     }
   ]
 }

@@ -1,0 +1,38 @@
+[
+  {
+    "expected_sector": "general",
+    "question": "What is artificial intelligence?",
+    "tested_at": "2026-12-28T14:40:52.346187+00:00",
+    "classification_correct": false,
+    "retrieval_count": 10,
+    "retrieval_errors": [],
+    "status": "PENDING_HUMAN_REVIEW",
+    "human_evidence_relevance": null,
+    "human_answer_support": null,
+    "actual_sector": "tech"
+  },
+  {
+    "expected_sector": "general",
+    "question": "How does machine learning differ from traditional programming?",
+    "tested_at": "2026-12-28T14:40:58.485791+00:00",
+    "classification_correct": false,
+    "retrieval_count": 6,
+    "retrieval_errors": [],
+    "status": "PENDING_HUMAN_REVIEW",
+    "human_evidence_relevance": null,
+    "human_answer_support": null,
+    "actual_sector": "tech"
+  },
+  {
+    "expected_sector": "general",
+    "question": "What is the difference between AI and automation?",
+    "tested_at": "2026-12-28T14:41:04.661755+00:00",
+    "classification_correct": false,
+    "retrieval_count": 7,
+    "retrieval_errors": [],
+    "status": "PENDING_HUMAN_REVIEW",
+    "human_evidence_relevance": null,
+    "human_answer_support": null,
+    "actual_sector": "tech"
+  }
+]

@@ -67,6 +67,197 @@
           "url": "https://clinicaltrials.gov/study/NCT05038761"
         }
       ]
+    },
+    "3e90c0db-484c-425f-b268-c0be37a6db61": {
+      "request_id": "3e90c0db-484c-425f-b268-c0be37a6db61",
+      "user_id": "a7359f77-d6a8-4c4c-9f22-0abb5aba3041",
+      "question": "What causes memory leaks in Python applications?",
+      "sector": "tech",
+      "status": "REQUEST_CHANGES",
+      "created_at": "2026-12-28T13:32:49.599652+00:00",
+      "draft": "Memory leaks in Python applications can be caused by several factors, including: 1. **Circular References**: Objects that reference each other can prevent the garbage collector from reclaiming memory. 2. **Unreleased Resources**: Failing to close files, network connections, or database connections can lead to memory not being freed. 3. **Global Variables**: Storing large objects in global variables can prevent them from being garbage collected. 4. **Third-party Libraries**: Some libraries may have their own memory management issues that can lead to leaks. 5. **Long-lived Objects**: Objects that persist for a long time without being cleared can accumulate memory usage over time. 6. **Improper Use of C Extensions**: If using C extensions, improper memory management can lead to leaks. 7. **Event Listeners**: Not removing event listeners can keep objects alive longer than necessary. 8. **Caching**: Excessive caching without proper eviction policies can lead to increased memory usage.",
+      "approved_answer": null,
+      "review": {
+        "reviewer_id": "2b2dc64c-7ebe-4f86-8a0d-649f3c7ea9fe",
+        "decision": "REQUEST_CHANGES",
+        "comments": "The preliminary answer identifies several plausible causes of memory leaks in Python, but the supporting evidence is only partially relevant. The response should distinguish actual memory leaks from normal memory retention, explain Python garbage collection and reference cycles more precisely, and provide practical diagnostic methods using tracemalloc, gc, and memory_profiler. Additional Python-specific evidence is required before approval.",
+        "at": "2026-12-28T14:21:19.087128+00:00"
+      },
+      "evidence": [
+        {
+          "title": "Huge memory leak from LDR - my host ran out of memory and became unresponsive :(",
+          "source": "GitHub Issues",
+          "url": "https://github.com/LearningCircuit/local-deep-research/issues/3826"
+        },
+        {
+          "title": "Memory growth when watching live research logs (separate from #3826 JS-rendering fix)",
+          "source": "GitHub Issues",
+          "url": "https://github.com/LearningCircuit/local-deep-research/issues/3976"
+        },
+        {
+          "title": "audit(R36): RAG Chunking and Redaction [Urgent]",
+          "source": "GitHub Issues",
+          "url": "https://github.com/arthrod/jubarte/issues/502"
+        },
+        {
+          "title": "Cowork VM causes persistent kernel pool leak (Toke/File/SeAt) leading to system-wide UI degradation on Windows",
+          "source": "GitHub Issues",
+          "url": "https://github.com/anthropics/claude-code/issues/91265"
+        },
+        {
+          "title": "Memory leaks in beaver",
+          "source": "GitHub Issues",
+          "url": "https://github.com/python-beaver/python-beaver/issues/186"
+        },
+        {
+          "title": "Identifying and Fixing Memory Leaks with Python's gc Module",
+          "source": "Stack Overflow",
+          "url": "https://stackoverflow.com/questions/79038129/identifying-and-fixing-memory-leaks-with-pythons-gc-module"
+        },
+        {
+          "title": "Memory Leak in Asynchronous HTTP Requests with aiohttp in Django",
+          "source": "Stack Overflow",
+          "url": "https://stackoverflow.com/questions/79158145/memory-leak-in-asynchronous-http-requests-with-aiohttp-in-django"
+        },
+        {
+          "title": "Embedded IronPython Memory Leak",
+          "source": "Stack Overflow",
+          "url": "https://stackoverflow.com/questions/1664567/embedded-ironpython-memory-leak"
+        },
+        {
+          "title": "Memory leak using BlobReader (Google App Engine, Python 2.7)",
+          "source": "Stack Overflow",
+          "url": "https://stackoverflow.com/questions/17381603/memory-leak-using-blobreader-google-app-engine-python-2-7"
+        },
+        {
+          "title": "IronPython Memory Leak When Calling Function With More Than 13 Parameters",
+          "source": "Stack Overflow",
+          "url": "https://stackoverflow.com/questions/4947109/ironpython-memory-leak-when-calling-function-with-more-than-13-parameters"
+        }
+      ]
+    },
+    "0be3eda7-562c-461d-b983-5dd7c5a4e2ce": {
+      "request_id": "0be3eda7-562c-461d-b983-5dd7c5a4e2ce",
+      "user_id": "a7359f77-d6a8-4c4c-9f22-0abb5aba3041",
+      "question": "What evidence supports exercise in diabetes prevention?",
+      "sector": "medical",
+      "status": "REQUEST_CHANGES",
+      "created_at": "2026-12-28T13:33:22.806665+00:00",
+      "draft": "The provided sources primarily consist of bibliographic metadata and do not contain clinical conclusions or evidence directly supporting the role of exercise in diabetes prevention. Therefore, they do not provide sufficient evidence to answer the question.",
+      "approved_answer": null,
+      "review": {
+        "reviewer_id": "162aab53-0788-4732-bfd3-c76885ab51db",
+        "decision": "REQUEST_CHANGES",
+        "comments": "The retrieved evidence is insufficient to support a reliable answer. Additional relevant scientific sources are required before approval.",
+        "at": "2026-12-28T13:38:14.725081+00:00"
+      },
+      "evidence": [
+        {
+          "title": "Nurse-led chat-based lifestyle intervention for pregnant women at risk of gestational diabetes: Study protocol for a multi-centre pragmatic randomised controlled trial.",
+          "source": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43244146/"
+        },
+        {
+          "title": "Sarcopenic obesity among middle-aged and older adults in Bengbu, China: prevalence and associated factors.",
+          "source": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43213927/"
+        },
+        {
+          "title": "Estimated cardiorespiratory fitness and long-term health outcomes: evidence from multiple large-scale cohorts.",
+          "source": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43188051/"
+        },
+        {
+          "title": "Study Protocol for a Randomized Clinical Trial Evaluating the Effectiveness of a Brazilian Lifestyle-Based Diabetes Prevention Program: The PROVEN-DIA Trial.",
+          "source": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43175050/"
+        },
+        {
+          "title": "Exercise, Physical Activity, and Dietary Protein in Relation to Gestational Diabetes and Preeclampsia: A Literature Review and Meta-Analysis.",
+          "source": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43174956/"
+        },
+        {
+          "title": "The Harmonized Interventions to Maintain Health Via Appropriate Risk Factor Modification and Lifestyle Changes in Pediatric, Adolescent and Young Adult Cancer Survivors Pilot Study",
+          "source": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/study/NCT04598646"
+        },
+        {
+          "title": "HOPE-CVD-Virtual: A Virtual Trial to Evaluate the Primary Prevention of CVD",
+          "source": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/study/NCT05827861"
+        },
+        {
+          "title": "Expanding Delivery of an Evidence-based Weight-loss Intervention to Enhance Access and Reach Underserved Groups After TBI",
+          "source": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/study/NCT05699772"
+        },
+        {
+          "title": "Illinois Workplace Wellness Study",
+          "source": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/study/NCT03164330"
+        },
+        {
+          "title": "Promoting Nutrition Security and Chronic Disease Management Through a Produce Prescription Program",
+          "source": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/study/NCT07117201"
+        }
+      ]
+    },
+    "1b82e471-1e85-416f-ad63-febeec891f41": {
+      "request_id": "1b82e471-1e85-416f-ad63-febeec891f41",
+      "user_id": "a7359f77-d6a8-4c4c-9f22-0abb5aba3041",
+      "question": "What risks are disclosed in a company's annual report?",
+      "sector": "finance",
+      "status": "NO_EVIDENCE",
+      "created_at": "2026-12-28T13:33:58.394469+00:00",
+      "draft": null,
+      "approved_answer": null,
+      "review": null,
+      "evidence": []
+    },
+    "4c5087a4-0b12-4064-8682-47b89d841948": {
+      "request_id": "4c5087a4-0b12-4064-8682-47b89d841948",
+      "user_id": "0efd42a9-9154-47ee-9699-1e6e8a628ea0",
+      "question": "How does machine learning differ from traditional programming?",
+      "sector": "tech",
+      "status": "PENDING_HUMAN_REVIEW",
+      "created_at": "2026-12-28T14:17:40.355439+00:00",
+      "draft": "Machine learning (ML) differs from traditional programming in that it enables computers to learn from real-world data and improve their performance over time without being explicitly programmed for each specific task. In traditional programming, developers write specific instructions for the computer to follow, while in machine learning, the focus is on creating algorithms that can identify patterns and make decisions based on data. This allows ML systems to adapt and optimize their performance as they are exposed to more data, whereas traditional programming relies on fixed rules and logic.",
+      "approved_answer": null,
+      "review": null,
+      "evidence": [
+        {
+          "title": "Research Governed Intent Programming as a general programming model",
+          "source": "GitHub Issues",
+          "url": "https://github.com/convergent-systems-co/praxis/issues/186"
+        },
+        {
+          "title": "How AI Training in Patiala Can Help You Start a Career in Artificial Intelligence",
+          "source": "GitHub Issues",
+          "url": "https://github.com/sahajpreet2360-ux/excellencetechnology23/issues/1"
+        },
+        {
+          "title": "nadir: super learning with flexible formulas",
+          "source": "GitHub Issues",
+          "url": "https://github.com/ropensci/software-review/issues/816"
+        },
+        {
+          "title": "Machine Learning",
+          "source": "GitHub Issues",
+          "url": "https://github.com/anitsh/til/issues/681"
+        },
+        {
+          "title": "Quantum Computing Fundamentals: Exploring the Next Generation of Computational Technology",
+          "source": "GitHub Issues",
+          "url": "https://github.com/zoejeon7/Informatics-Engineering-Driving-Innovation-in-the-Digital-Era-A-Contemporary-Analysis/issues/24"
+        },
+        {
+          "title": "Haskell algorithm advice and suggestions for alternate solutions",
+          "source": "Stack Overflow",
+          "url": "https://stackoverflow.com/questions/24748750/haskell-algorithm-advice-and-suggestions-for-alternate-solutions"
+        }
+      ]
     }
   }
 }

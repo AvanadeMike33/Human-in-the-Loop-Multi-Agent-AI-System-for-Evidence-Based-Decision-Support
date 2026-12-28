@@ -7,6 +7,22 @@
         "hash": "Je+L4VZ9VsadykKKamfz0vY8O0grv4alV0FCE6eOdSY=",
         "iterations": 250000
       }
+    },
+    "a7359f77-d6a8-4c4c-9f22-0abb5aba3041": {
+      "name": "Mirco Ciarroco",
+      "credentials": {
+        "salt": "JnTgynKK7zPp9Cc19BF25g==",
+        "hash": "iJ7py5bGANmFi+dmV6QAWfoORksSfPW9a8Ffi8OILFw=",
+        "iterations": 250000
+      }
+    },
+    "0efd42a9-9154-47ee-9699-1e6e8a628ea0": {
+      "name": "Gianna Sperti",
+      "credentials": {
+        "salt": "gXVrc+MxOXmw7dq8cg1q7w==",
+        "hash": "btI/cFEMs4tcnvZBGSHj2Zvt3VHAtCWQOtJNtV234+Q=",
+        "iterations": 250000
+      }
     }
   }
 }
