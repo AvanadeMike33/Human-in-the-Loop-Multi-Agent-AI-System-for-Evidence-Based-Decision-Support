@@ -1,0 +1,38 @@
+[
+  {
+    "expected_sector": "tech",
+    "question": "Why does Python produce a segmentation fault?",
+    "tested_at": "2026-12-28T14:24:56.042939+00:00",
+    "classification_correct": true,
+    "retrieval_count": 10,
+    "retrieval_errors": [],
+    "status": "PENDING_HUMAN_REVIEW",
+    "human_evidence_relevance": null,
+    "human_answer_support": null,
+    "actual_sector": "tech"
+  },
+  {
+    "expected_sector": "tech",
+    "question": "How can I optimize pandas DataFrame operations?",
+    "tested_at": "2026-12-28T14:25:02.313469+00:00",
+    "classification_correct": true,
+    "retrieval_count": 10,
+    "retrieval_errors": [],
+    "status": "PENDING_HUMAN_REVIEW",
+    "human_evidence_relevance": null,
+    "human_answer_support": null,
+    "actual_sector": "tech"
+  },
+  {
+    "expected_sector": "tech",
+    "question": "What causes memory leaks in Python applications?",
+    "tested_at": "2026-12-28T14:25:11.021610+00:00",
+    "classification_correct": true,
+    "retrieval_count": 10,
+    "retrieval_errors": [],
+    "status": "PENDING_HUMAN_REVIEW",
+    "human_evidence_relevance": null,
+    "human_answer_support": null,
+    "actual_sector": "tech"
+  }
+]

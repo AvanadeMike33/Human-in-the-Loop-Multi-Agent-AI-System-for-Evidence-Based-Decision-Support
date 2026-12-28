@@ -1,0 +1,38 @@
+[
+  {
+    "expected_sector": "medical",
+    "question": "What are the main risk factors for Type 2 diabetes?",
+    "tested_at": "2026-12-28T14:26:35.654590+00:00",
+    "classification_correct": true,
+    "retrieval_count": 10,
+    "retrieval_errors": [],
+    "status": "PENDING_HUMAN_REVIEW",
+    "human_evidence_relevance": null,
+    "human_answer_support": null,
+    "actual_sector": "medical"
+  },
+  {
+    "expected_sector": "medical",
+    "question": "What evidence supports exercise in diabetes prevention?",
+    "tested_at": "2026-12-28T14:26:41.055440+00:00",
+    "classification_correct": true,
+    "retrieval_count": 10,
+    "retrieval_errors": [],
+    "status": "PENDING_HUMAN_REVIEW",
+    "human_evidence_relevance": null,
+    "human_answer_support": null,
+    "actual_sector": "medical"
+  },
+  {
+    "expected_sector": "medical",
+    "question": "What are the limitations of continuous glucose monitoring?",
+    "tested_at": "2026-12-28T14:26:46.352155+00:00",
+    "classification_correct": true,
+    "retrieval_count": 10,
+    "retrieval_errors": [],
+    "status": "PENDING_HUMAN_REVIEW",
+    "human_evidence_relevance": null,
+    "human_answer_support": null,
+    "actual_sector": "medical"
+  }
+]
